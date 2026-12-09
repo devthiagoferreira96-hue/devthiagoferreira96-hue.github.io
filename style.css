@@ -235,4 +235,7 @@ figcaption { color: var(--suave); font-size: .88rem; margin-top: 10px; }
 
 /* ================================================================ fundo rede neural (neural.js) */
 .rede-neural { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
-.trilho, .rodape { position: relative; z-index: 1; }
+main, .rodape { position: relative; z-index: 1; }
+/* halo da cor do fundo atrás dos textos: as linhas e raios passam sem atrapalhar a leitura */
+main, .rodape { text-shadow: 0 0 4px var(--fundo), 0 0 10px var(--fundo), 0 0 18px var(--fundo); }
+.botao.primario, .botao.primario * { text-shadow: none; }
